@@ -9,7 +9,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🔭 I’m currently working on **Velora Fashion**
+- 🔭 I’m currently working on **Software Engineering Projects**
 - 🌱 I’m currently learning **React / Python / Cloud / etc.**
 - 💬 Ask me about **Web Development, UI/UX, or anything you love**
 - 📫 Reach me at: **chalanahasinthadias@gmail.com**
