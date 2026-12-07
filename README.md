@@ -4,6 +4,9 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Chalana+Dias+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Building+Cool+Stuff+on+the+Web+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
+<p>
+  Software Engineering Undergraduate | Fullstack Developer | Building Practical Software Solutions 🚀
+</p>
 
 
 ---
@@ -11,7 +14,7 @@
 ### 👨‍💻 About Me
 - 🔭 I’m currently working on **Software Engineering Projects**
 - 🌱 I’m currently learning **React / Python / Cloud / etc.**
-- 💬 Ask me about **Web Development, UI/UX, or anything you love**
+- 💬 Ask me about **Web Development, UI/UX, or anything**
 - 📫 Reach me at: **chalanahasinthadias@gmail.com**
 
 ---
